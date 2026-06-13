@@ -1,0 +1,26 @@
+# Python
+ml/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ANSYS solver working directories (regenerable, large)
+CFD-ML_files/
+.CFD-ML_files.backup/
+*.mshdb
+*.cas.h5
+*.dat.h5
+SolutionMonitor*
+
+# Large generated datasets / fields (regenerate via the sweep scripts)
+ml/sweep_fields/
+ml/cfd_field_param_dataset.csv.gz
+
+# Duplicate run logs (a representative run is kept under ml/run_20260612-215430/)
+ml/run_logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
